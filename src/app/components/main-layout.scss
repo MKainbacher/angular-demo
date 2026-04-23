@@ -1,0 +1,19 @@
+:host {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.appbar {
+    background: #0093d6;
+    color: white;
+}
+
+.sidenav-container {
+    flex: 1 1 auto;
+}
+
+.sidenav {
+    background: #14395f;
+    color: white;
+}
